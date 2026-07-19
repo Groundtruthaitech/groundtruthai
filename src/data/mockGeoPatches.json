@@ -1,0 +1,183 @@
+{
+  "asOf": "2026-07-05T16:20:00Z",
+  "source": "mock",
+  "secureGridKm": 1,
+  "grid": {
+    "columns": 14,
+    "rows": 12,
+    "originLat": 31.05,
+    "originLon": 34.86,
+    "stepLat": 0.34,
+    "stepLon": 0.28
+  },
+  "hotspots": [
+    {
+      "id": "HS-7X9",
+      "gridX": 3,
+      "gridY": 8,
+      "confidence": 0.964,
+      "terrainDomain": "Karst / Subsurface",
+      "dominantSignal": "Radar Void + Thermal Delta over limestone cavity",
+      "provenanceGrade": "A-",
+      "siteCategory": "tomb",
+      "isSensitive": true,
+      "expertId": "expert_karst"
+    },
+    {
+      "id": "HS-2K4",
+      "gridX": 4,
+      "gridY": 7,
+      "confidence": 0.948,
+      "terrainDomain": "Mountain",
+      "dominantSignal": "Terrace Geometry + VH Spike",
+      "provenanceGrade": "A-",
+      "siteCategory": "terrace",
+      "isSensitive": false,
+      "expertId": "expert_mountain"
+    },
+    {
+      "id": "HS-9Q1",
+      "gridX": 9,
+      "gridY": 9,
+      "confidence": 0.935,
+      "terrainDomain": "Desert",
+      "dominantSignal": "Subsurface Linear Trace",
+      "provenanceGrade": "B+",
+      "siteCategory": "tunnel",
+      "isSensitive": true,
+      "expertId": "expert_desert"
+    },
+    {
+      "id": "HS-4M8",
+      "gridX": 12,
+      "gridY": 3,
+      "confidence": 0.971,
+      "terrainDomain": "Desert",
+      "dominantSignal": "Thermal Inertia Edge",
+      "provenanceGrade": "A",
+      "siteCategory": "enclosure",
+      "isSensitive": false,
+      "expertId": "expert_desert"
+    },
+    {
+      "id": "HS-1C6",
+      "gridX": 7,
+      "gridY": 2,
+      "confidence": 0.919,
+      "terrainDomain": "Wadi / Riverine",
+      "dominantSignal": "Channel-margin moisture retention anomaly",
+      "provenanceGrade": "B+",
+      "siteCategory": "cistern",
+      "isSensitive": true,
+      "expertId": "expert_wadi"
+    },
+    {
+      "id": "HS-8R2",
+      "gridX": 6,
+      "gridY": 7,
+      "confidence": 0.952,
+      "terrainDomain": "Wadi / Riverine",
+      "dominantSignal": "Linear corridor response along paleo-drainage",
+      "provenanceGrade": "A-",
+      "siteCategory": "settlement",
+      "isSensitive": false,
+      "expertId": "expert_wadi"
+    },
+    {
+      "id": "HS-5T0",
+      "gridX": 10,
+      "gridY": 5,
+      "confidence": 0.927,
+      "terrainDomain": "Desert",
+      "dominantSignal": "Circular Enclosure Signature",
+      "provenanceGrade": "B",
+      "siteCategory": "enclosure",
+      "isSensitive": false,
+      "expertId": "expert_desert"
+    },
+    {
+      "id": "HS-3V7",
+      "gridX": 2,
+      "gridY": 9,
+      "confidence": 0.906,
+      "terrainDomain": "Karst / Subsurface",
+      "dominantSignal": "Cave-adjacent radar void response",
+      "provenanceGrade": "B",
+      "siteCategory": "cave",
+      "isSensitive": true,
+      "expertId": "expert_karst"
+    },
+    {
+      "id": "HS-6A3",
+      "gridX": 7,
+      "gridY": 1,
+      "confidence": 0.898,
+      "terrainDomain": "Wadi / Riverine",
+      "dominantSignal": "NW-SE elongated alluvial pattern break",
+      "provenanceGrade": "B-",
+      "siteCategory": "field-system",
+      "isSensitive": false,
+      "expertId": "expert_wadi"
+    },
+    {
+      "id": "HS-0N5",
+      "gridX": 11,
+      "gridY": 8,
+      "confidence": 0.889,
+      "terrainDomain": "Desert",
+      "dominantSignal": "Rectilinear Low Albedo",
+      "provenanceGrade": "B-",
+      "siteCategory": "well",
+      "isSensitive": true,
+      "expertId": "expert_desert"
+    },
+    {
+      "id": "HS-2L8",
+      "gridX": 12,
+      "gridY": 5,
+      "confidence": 0.941,
+      "terrainDomain": "Desert",
+      "dominantSignal": "Trackway Lattice + SAR Microtexture",
+      "provenanceGrade": "A-",
+      "siteCategory": "route-feature",
+      "isSensitive": false,
+      "expertId": "expert_desert"
+    },
+    {
+      "id": "HS-4B2",
+      "gridX": 4,
+      "gridY": 8,
+      "confidence": 0.923,
+      "terrainDomain": "Mountain",
+      "dominantSignal": "Slope-Normal Geometry",
+      "provenanceGrade": "B+",
+      "siteCategory": "tomb",
+      "isSensitive": true,
+      "expertId": "expert_mountain"
+    },
+    {
+      "id": "HS-9D6",
+      "gridX": 6,
+      "gridY": 8,
+      "confidence": 0.959,
+      "terrainDomain": "Wadi / Riverine",
+      "dominantSignal": "Paleo-channel edge with elongated anomaly cluster",
+      "provenanceGrade": "A-",
+      "siteCategory": "settlement",
+      "isSensitive": false,
+      "expertId": "expert_wadi"
+    },
+    {
+      "id": "HS-6Y1",
+      "gridX": 8,
+      "gridY": 2,
+      "confidence": 0.904,
+      "terrainDomain": "Urban Fringe",
+      "dominantSignal": "Field Boundary Ghosting",
+      "provenanceGrade": "B",
+      "siteCategory": "urban-fringe",
+      "isSensitive": false,
+      "expertId": "expert_urban"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "performance": {
+    "eyebrow": "أداء النموذج",
+    "title": "لوحة تقييم صريحة",
+    "macroAuc": "Macro AUC",
+    "palestineAuc": "Palestine holdout AUC",
+    "evalIntegrity": "سلامة التقييم",
+    "spatialHoldout": "اختبار مكاني منفصل",
+    "noLeakage": "لا تسرب",
+    "protocolNotes": "ملاحظات البروتوكول",
+    "evalProtocolNotes": "تعرض المقاييس باستخدام عينات اختبار مفصولة مكانيا وتقييم يستبعد مجموعات الوسوم حتى لا تتسرب الخلايا القريبة إلى طيات التحقق.",
+    "thresholdNote": "تم ضبط العتبات لفرز مرشحين محافظ، لا لادعاءات اكتشاف ذاتية."
+  },
+  "metrics": {
+    "roc": "منحنى ROC",
+    "regionAuc": "AUC حسب المنطقة",
+    "confusion": "مصفوفة الالتباس",
+    "threshold": "العتبة",
+    "knownLimitations": "قيود معروفة",
+    "falsePositiveRate": "False Positive Rate",
+    "truePositiveRate": "True Positive Rate",
+    "truePositive": "صحيح إيجابي",
+    "falsePositive": "خطأ إيجابي",
+    "falseNegative": "خطأ سلبي",
+    "trueNegative": "صحيح سلبي",
+    "limitations": [
+      "قلة الوسوم العامة تحد من معايرة دقيقة في التضاريس قليلة المسح.",
+      "البناء الحديث والاضطراب الزراعي قد يحاكيان الهندسة الأثرية.",
+      "إخفاء الإحداثيات الآمن يقلل عمدا الدقة المكانية الظاهرة.",
+      "طبقات البلاطات و DEM التجريبية عناصر نائبة حتى تتصل مصادر بيانات خارجية موقعة."
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "app": {
+    "org": "GroundTruth AI",
+    "name": "Heritage Sentinel",
+    "version": "Mission Console v4",
+    "demo": "Demo Mode"
+  },
+  "nav": {
+    "overview": "Overview",
+    "live": "Live Scan",
+    "geospatial": "Geospatial",
+    "performance": "Performance",
+    "provenance": "Provenance",
+    "about": "About"
+  },
+  "auth": {
+    "login": "Log in",
+    "signup": "Sign up",
+    "logout": "Log out",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "submitLogin": "Access console",
+    "submitSignup": "Create demo account",
+    "loginTitle": "Operator Login",
+    "signupTitle": "Demo Access Request",
+    "finePrint": "Demo account - not connected to a production identity system yet.",
+    "signedIn": "Signed in",
+    "validationEmail": "Enter a valid email address.",
+    "validationPassword": "Password must be at least 8 characters.",
+    "validationMatch": "Passwords must match.",
+    "invalidCredentials": "Invalid demo credentials.",
+    "switchLogin": "Already have access? Log in",
+    "switchSignup": "Need access? Sign up"
+  },
+  "common": {
+    "secure": "Secure",
+    "authorized": "Authorized",
+    "locked": "Locked",
+    "cancel": "Cancel",
+    "close": "Close",
+    "loadingLabel": "Loading",
+    "loading": "Hydrating mock mission data",
+    "dataError": "Data provider error",
+    "noData": "No mission data returned.",
+    "mock": "Mock data source",
+    "secureGridSnap": "Secure mode grid snap",
+    "sensitiveMasked": "Sensitive category masked",
+    "preciseCoordinate": "Authorized precise coordinate"
+  },
+  "state": {
+    "idle": "idle",
+    "scanning": "scanning",
+    "complete": "complete"
+  },
+  "experts": {
+    "expert_mountain": {
+      "name": "Mountain Expert",
+      "domain": "Mountain",
+      "specialization": "Ridge-top, terrace, slope-normal geometry and limestone exposure contexts."
+    },
+    "expert_desert": {
+      "name": "Desert Expert",
+      "domain": "Desert",
+      "specialization": "Arid steppe, low vegetation, caravan route, enclosure and thermal inertia contexts."
+    },
+    "expert_coastal": {
+      "name": "Coastal Expert",
+      "domain": "Coastal / Valley",
+      "specialization": "Alluvial margins, cropmark signatures, valley floors and coastal plain disturbances."
+    },
+    "expert_urban": {
+      "name": "Urban Fringe Expert",
+      "domain": "Urban Fringe",
+      "specialization": "Built-up edge rejection, false-positive suppression and modern disturbance separation."
+    },
+    "expert_wadi": {
+      "name": "Wadi / Riverine Expert",
+      "domain": "Wadi / Riverine",
+      "specialization": "Corridor and drainage-network geometry: elongated NW-SE anomaly clusters, historic watercourses and channel-margin terracing."
+    },
+    "expert_karst": {
+      "name": "Karst / Subsurface Expert",
+      "domain": "Karst / Subsurface",
+      "specialization": "Limestone-terrain subsurface signatures: void/cavity indicators, sinkhole-adjacent geometry and thermal-anomaly-over-cavity patterns."
+    }
+  }
+}

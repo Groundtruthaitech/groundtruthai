@@ -1,0 +1,36 @@
+{
+  "live": {
+    "eyebrow": "Live scan",
+    "title": "Stepped Inference Pipeline",
+    "pipelineState": "Pipeline state",
+    "featureFamilies": "Feature families",
+    "resultHotspots": "Result hotspots",
+    "secureGridOutput": "secure grid output"
+  },
+  "pipeline": {
+    "title": "Stepped Pipeline",
+    "stream": "Live Feature Stream",
+    "activeExperts": "Active experts",
+    "done": "done",
+    "live": "live",
+    "queued": "queued",
+    "complete": "Scan complete // Hotspot overlay committed to secure grid",
+    "start": "Start / Resume",
+    "stop": "Stop / Return to Idle",
+    "confirmStop": "Stop scan and return to IDLE?",
+    "steps": {
+      "acquiring": "Acquiring imagery",
+      "extracting": "Extracting features",
+      "routing": "Routing through MoE",
+      "scoring": "Inference scoring",
+      "results": "Results"
+    },
+    "details": {
+      "acquiring": "GEE pull // Sentinel-2, Sentinel-1 SAR, Landsat thermal",
+      "extracting": "Band math, SAR coherence, DEM derivatives",
+      "routing": "Terrain domain router activates expert heads",
+      "scoring": "Confidence calibration and severity ranking",
+      "results": "New hotspots committed to secure grid"
+    }
+  }
+}

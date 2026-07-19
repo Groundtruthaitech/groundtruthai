@@ -1,0 +1,24 @@
+{
+  "geospatial": {
+    "eyebrow": "Geospatial view",
+    "title": "Secure Hotspot Overlay",
+    "exportCsv": "Export CSV",
+    "exportPdf": "Export PDF",
+    "secureGrid": "Secure grid",
+    "renderedPoints": "Rendered points",
+    "sensitiveRecords": "Sensitive records",
+    "policy": "coordinate masking policy",
+    "neverPrecise": "never precise by default",
+    "access": "Coordinate Access Control",
+    "showPrecise": "Show precise coordinates",
+    "authorized": "Authenticated operator",
+    "locked": "Sign in to reveal precise coordinate toggle",
+    "critical": "Critical",
+    "hotspot": "Hotspot",
+    "watch": "Watch / clear",
+    "confidence": "Confidence",
+    "provenance": "Provenance",
+    "coordinates": "Coordinates",
+    "noBasemap": "No basemap rendered // secure analytical overlay"
+  }
+}

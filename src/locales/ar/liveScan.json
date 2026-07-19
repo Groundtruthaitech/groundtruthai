@@ -1,0 +1,36 @@
+{
+  "live": {
+    "eyebrow": "المسح الحي",
+    "title": "مسار الاستدلال المرحلي",
+    "pipelineState": "حالة المسار",
+    "featureFamilies": "عائلات الخصائص",
+    "resultHotspots": "نقاط النتائج",
+    "secureGridOutput": "مخرج الشبكة الآمنة"
+  },
+  "pipeline": {
+    "title": "المسار المرحلي",
+    "stream": "تدفق الخصائص الحي",
+    "activeExperts": "الخبراء النشطون",
+    "done": "منجز",
+    "live": "حي",
+    "queued": "في الانتظار",
+    "complete": "اكتمل المسح // تم تثبيت طبقة النقاط على الشبكة الآمنة",
+    "start": "بدء / متابعة",
+    "stop": "إيقاف / عودة للخمول",
+    "confirmStop": "إيقاف المسح والعودة إلى IDLE؟",
+    "steps": {
+      "acquiring": "التقاط الصور",
+      "extracting": "استخراج الخصائص",
+      "routing": "التوجيه عبر خبراء MoE",
+      "scoring": "تقدير الاستدلال",
+      "results": "النتائج"
+    },
+    "details": {
+      "acquiring": "سحب GEE // Sentinel-2, Sentinel-1 SAR, Landsat thermal",
+      "extracting": "حساب الحزم، تماسك SAR، مشتقات DEM",
+      "routing": "موجه نطاق التضاريس يفعل رؤوس الخبراء",
+      "scoring": "معايرة الثقة وترتيب الشدة",
+      "results": "تم إرسال النقاط الجديدة إلى الشبكة الآمنة"
+    }
+  }
+}

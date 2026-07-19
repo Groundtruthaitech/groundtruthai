@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <rect width="960" height="640" fill="#061014"/>
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.01 0.032" numOctaves="5" seed="43"/><feColorMatrix values="0.1 0 0 0 0.01 0 0.32 0 0 0.06 0 0 0.42 0 0.08 0 0 0 1 0"/></filter>
+  <rect width="960" height="640" filter="url(#n)" opacity="0.7"/>
+  <path d="M-40 198 C100 242 178 320 306 336 C454 354 566 276 686 322 C790 362 856 464 1008 498" fill="none" stroke="#29475f" stroke-width="52" opacity="0.38"/>
+  <path d="M0 210 C162 300 256 382 430 344 C590 310 666 358 810 452" fill="none" stroke="#6a7351" stroke-width="12" opacity="0.2"/>
+  <g opacity="0.18" fill="#b7d7d8">
+    <circle cx="272" cy="168" r="4"/><circle cx="284" cy="184" r="3"/><circle cx="300" cy="162" r="2"/>
+    <circle cx="684" cy="420" r="5"/><circle cx="704" cy="436" r="3"/><circle cx="724" cy="418" r="2"/>
+  </g>
+</svg>

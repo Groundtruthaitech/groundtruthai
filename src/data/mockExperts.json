@@ -1,0 +1,104 @@
+[
+  {
+    "id": "expert_mountain",
+    "name": "Mountain Expert",
+    "domain": "Mountain",
+    "trafficShare": 0.21,
+    "sampleSize": 428,
+    "specialization": "Ridge-top, terrace, slope-normal geometry and limestone exposure contexts.",
+    "dominantBands": ["Brightness", "NDBI", "Slope", "TPI_100m"],
+    "featureSignature": [
+      { "name": "Brightness", "weight": 0.82 },
+      { "name": "NDBI", "weight": 0.74 },
+      { "name": "Slope", "weight": 0.69 },
+      { "name": "TPI_100m", "weight": 0.64 }
+    ],
+    "color": "#4FD8C4",
+    "asOf": "2026-07-05T16:20:00Z"
+  },
+  {
+    "id": "expert_desert",
+    "name": "Desert Expert",
+    "domain": "Desert",
+    "trafficShare": 0.23,
+    "sampleSize": 612,
+    "specialization": "Arid steppe, low vegetation, caravan route, enclosure and thermal inertia contexts.",
+    "dominantBands": ["BSI", "SAR_VV", "SAR_VH", "ThermalVariance"],
+    "featureSignature": [
+      { "name": "BSI", "weight": 0.88 },
+      { "name": "SAR_VV", "weight": 0.77 },
+      { "name": "SAR_VH", "weight": 0.71 },
+      { "name": "ThermalVariance", "weight": 0.66 }
+    ],
+    "color": "#E8A23D",
+    "asOf": "2026-07-05T16:20:00Z"
+  },
+  {
+    "id": "expert_coastal",
+    "name": "Coastal Expert",
+    "domain": "Coastal / Valley",
+    "trafficShare": 0.18,
+    "sampleSize": 391,
+    "specialization": "Alluvial margins, cropmark signatures, wadis, valley floors and coastal plain disturbances.",
+    "dominantBands": ["NDVI", "MoistureIndex", "SAR_Coherence", "Elevation"],
+    "featureSignature": [
+      { "name": "NDVI", "weight": 0.73 },
+      { "name": "MoistureIndex", "weight": 0.70 },
+      { "name": "SAR_Coherence", "weight": 0.67 },
+      { "name": "Elevation", "weight": 0.58 }
+    ],
+    "color": "#4FD8C4",
+    "asOf": "2026-07-05T16:20:00Z"
+  },
+  {
+    "id": "expert_urban",
+    "name": "Urban Fringe Expert",
+    "domain": "Urban Fringe",
+    "trafficShare": 0.12,
+    "sampleSize": 284,
+    "specialization": "Built-up edge rejection, false-positive suppression and modern disturbance separation.",
+    "dominantBands": ["NDBI", "RoadDistance", "TextureEntropy", "SAR_Coherence"],
+    "featureSignature": [
+      { "name": "NDBI", "weight": 0.86 },
+      { "name": "RoadDistance", "weight": 0.76 },
+      { "name": "TextureEntropy", "weight": 0.62 },
+      { "name": "SAR_Coherence", "weight": 0.56 }
+    ],
+    "color": "#4FD8C4",
+    "asOf": "2026-07-05T16:20:00Z"
+  },
+  {
+    "id": "expert_wadi",
+    "name": "Wadi / Riverine Expert",
+    "domain": "Wadi / Riverine",
+    "trafficShare": 0.14,
+    "sampleSize": 346,
+    "specialization": "Corridor and drainage-network geometry: elongated NW-SE anomaly clusters, historic watercourses and channel-margin terracing.",
+    "dominantBands": ["MoistureIndex", "NDVI", "FlowAccumulation", "SAR_Coherence"],
+    "featureSignature": [
+      { "name": "MoistureIndex", "weight": 0.84 },
+      { "name": "FlowAccumulation", "weight": 0.79 },
+      { "name": "NDVI", "weight": 0.68 },
+      { "name": "SAR_Coherence", "weight": 0.61 }
+    ],
+    "color": "#4FD8C4",
+    "asOf": "2026-07-05T16:20:00Z"
+  },
+  {
+    "id": "expert_karst",
+    "name": "Karst / Subsurface Expert",
+    "domain": "Karst / Subsurface",
+    "trafficShare": 0.12,
+    "sampleSize": 319,
+    "specialization": "Limestone-terrain subsurface signatures: void/cavity indicators, sinkhole-adjacent geometry and thermal-anomaly-over-cavity patterns.",
+    "dominantBands": ["Radar_Void", "Thermal_Delta", "Moisture_Leak", "Slope"],
+    "featureSignature": [
+      { "name": "Radar_Void", "weight": 0.87 },
+      { "name": "Thermal_Delta", "weight": 0.81 },
+      { "name": "Moisture_Leak", "weight": 0.73 },
+      { "name": "Slope", "weight": 0.62 }
+    ],
+    "color": "#4FD8C4",
+    "asOf": "2026-07-05T16:20:00Z"
+  }
+]
