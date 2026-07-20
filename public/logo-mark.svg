@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <linearGradient id="gt-grad" x1="14" y1="14" x2="82" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#37E6FF"/>
+      <stop offset="1" stop-color="#17D4C0"/>
+    </linearGradient>
+  </defs>
+  <!-- hexagonal core outline (pointy-top, architectural) -->
+  <path d="M48 22 L70.52 35 L70.52 61 L48 74 L25.48 61 L25.48 35 Z"
+        stroke="url(#gt-grad)" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- inner pulse ring -->
+  <circle cx="48" cy="48" r="9.5" stroke="url(#gt-grad)" stroke-width="1.5" opacity="0.55"/>
+  <!-- central pulse node -->
+  <circle cx="48" cy="48" r="3.5" fill="#37E6FF"/>
+  <!-- orbiting filament ring broken by a gap -->
+  <path d="M 81.45 62.64 A 34 34 0 1 1 76.84 30.19"
+        stroke="url(#gt-grad)" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- orbital node at filament tip -->
+  <circle cx="76.84" cy="30.19" r="2.6" fill="#17D4C0"/>
+</svg>

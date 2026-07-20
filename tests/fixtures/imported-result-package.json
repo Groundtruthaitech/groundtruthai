@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-07-20T00:00:00.000Z",
+  "mode": "imported",
+  "classification": "REAL_FUNCTIONAL",
+  "mission": {
+    "id": "TEST-IMPORT-001",
+    "name": "Synthetic integration fixture",
+    "status": "completed",
+    "aoi": {
+      "id": "TEST-AOI-001",
+      "name": "Synthetic integration sector",
+      "center": { "latitude": 10, "longitude": 10 },
+      "radiusKm": 2,
+      "crs": "EPSG:4326"
+    },
+    "scientificDisposition": "candidate_for_review"
+  },
+  "sensors": [],
+  "model": { "name": "TEST FIXTURE MODEL", "version": "0.0.0", "isSimulated": true },
+  "preprocessor": { "name": "TEST FIXTURE PREPROCESSOR", "version": "0.0.0" },
+  "candidates": [
+    {
+      "id": "TEST-CANDIDATE-001",
+      "rank": 1,
+      "targetClass": "SYNTHETIC_TEST_TARGET",
+      "coordinate": { "latitude": 10.001, "longitude": 10.001 },
+      "probability": 0.7,
+      "confidence": 0.65,
+      "uncertainty": { "method": "test_fixture", "score": 0.2 },
+      "ood": { "status": "unknown" },
+      "evidenceLayerIds": [],
+      "reviewState": "unreviewed"
+    }
+  ],
+  "evidenceLayers": [],
+  "logs": [],
+  "exports": [],
+  "integrity": { "files": [], "verificationStatus": "unverified" },
+  "limitations": ["Synthetic browser-test fixture; not a scientific result."]
+}

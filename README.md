@@ -1,30 +1,45 @@
-# Heritage Sentinel Mission Console v2
+# GroundTruth AI Mission Console
 
-React/Vite tactical mission console for the Heritage Sentinel / GroundTruth AI mock-data MVP.
+Integration-ready React, TypeScript and Three.js interface based on approved visual version `82850b7`.
+
+Frontend package version: `0.8.2851`.
+
+## Runtime Modes
+
+- `DEMO`: procedural visuals and simulated telemetry. No scientific analysis is executed.
+- `IMPORTED`: validates and loads a GroundTruth AI result package.
+- `LIVE`: connects to a backend configured with `VITE_GT_API_BASE_URL`.
+
+Operational datasets, model files, candidate coordinates, credentials and private evidence are not included in this repository.
 
 ## Run
 
 ```powershell
-npm install
+npm ci
 npm run dev
 ```
 
-The development server defaults to `http://127.0.0.1:5173`.
+Production verification:
 
-## Architecture
+```powershell
+npm run lint
+npm run build
+npm run test:e2e
+```
 
-- `src/data`: mock JSON layer for geo-patch grid inputs, expert definitions and model metrics.
-- `src/lib`: `DataProvider` interface, mock implementation, coordinate access-control helpers and export stubs.
-- `src/store`: Zustand app state for navigation, scan state, selected hex/expert and secure mode.
-- `src/components`: mission shell controls, 3D routing scene, deck.gl map, metrics charts and pipeline UI.
-- `src/pages`: Overview, Live Scan, Geospatial, Model Performance, Provenance and About.
+## Backend Configuration
 
-## Security posture
+Create `.env.local` without committing it:
 
-This repository contains synthetic demonstration data only. Operational evidence, candidate
-coordinates, execution logs, model artifacts and private environment files are intentionally
-excluded from version control.
+```text
+VITE_GT_API_BASE_URL=https://your-fastapi-host.example
+```
 
-The app defaults to secure coordinate display. Sensitive categories such as tombs, caves, wells,
-cisterns and tunnels remain snapped to a coarse grid unless `isAuthorized` is true in the store.
-The public UI deliberately exposes no control that grants authorization.
+The required endpoints and data mapping are documented in [BACKEND_INTEGRATION_CONTRACTS.md](BACKEND_INTEGRATION_CONTRACTS.md). The canonical result schema is [RESULT_PACKAGE_SCHEMA.json](RESULT_PACKAGE_SCHEMA.json).
+
+## Security
+
+- Demo values must never be interpreted as archaeological findings.
+- Imported packages are rejected when required identity, uncertainty, OOD or integrity fields are malformed.
+- Live authentication is expected through secure same-site cookies; no API keys are stored in the frontend.
+- Exact operational coordinates and result artifacts remain backend-controlled.

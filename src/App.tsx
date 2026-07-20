@@ -1,96 +1,45 @@
-import { useEffect, useState } from "react";
-import { AppHeader } from "./components/AppHeader";
-import { DemoBadge } from "./components/DemoBadge";
-import { LoadingPanel } from "./components/LoadingPanel";
-import { Nav } from "./components/Nav";
-import { useLanguage } from "./i18n/LanguageContext";
-import { authProvider } from "./lib/authProvider";
-import { mockDataProvider } from "./lib/mockDataProvider";
-import { About } from "./pages/About";
-import { Geospatial } from "./pages/Geospatial";
-import { LiveScan } from "./pages/LiveScan";
-import { ModelPerformance } from "./pages/ModelPerformance";
-import { Overview } from "./pages/Overview";
-import { Provenance } from "./pages/Provenance";
-import { InvestorDemo } from "./pages/InvestorDemo";
-import { useMissionStore } from "./store/useMissionStore";
-import type { MissionData } from "./types";
+/**
+ * App — route table (design.md §9). CHILDREN pattern: Layout renders
+ * `{children}` and wraps <Routes> (react-dev.md "Layout + routing contract").
+ * Layout auto-bypasses the shell on `/` (home has its own minimal nav).
+ */
+import { lazy, Suspense } from 'react';
+import { Routes, Route, Navigate } from 'react-router-dom';
+import Layout from '@/components/Layout';
 
-export default function App() {
-  const demoMode = new URLSearchParams(window.location.search).get("demo") === "1";
-  return demoMode ? <InvestorDemo /> : <LegacyApp />;
+const Home = lazy(() => import('@/pages/Home'));
+const Console = lazy(() => import('@/pages/Console'));
+const Scan = lazy(() => import('@/pages/Scan'));
+const Viewer = lazy(() => import('@/pages/Viewer'));
+const Layers = lazy(() => import('@/pages/Layers'));
+const Anomalies = lazy(() => import('@/pages/Anomalies'));
+const Reports = lazy(() => import('@/pages/Reports'));
+const Integrity = lazy(() => import('@/pages/Integrity'));
+const Export = lazy(() => import('@/pages/Export'));
+const Settings = lazy(() => import('@/pages/Settings'));
+
+function RouteFallback() {
+  return <div role="status" className="flex min-h-[50vh] items-center justify-center font-mono text-xs uppercase tracking-label text-gt-cyan">Loading module…</div>;
 }
 
-function LegacyApp() {
-  const { dir, t } = useLanguage();
-  const currentView = useMissionStore((state) => state.currentView);
-  const setAuthSession = useMissionStore((state) => state.setAuthSession);
-  const [data, setData] = useState<MissionData | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-
-    async function loadMissionData() {
-      try {
-        setLoading(true);
-        const missionData = await mockDataProvider.getMissionData();
-        if (!cancelled) setData(missionData);
-      } catch (err) {
-        if (!cancelled) setError(err instanceof Error ? err.message : "Unknown data-provider error");
-      } finally {
-        if (!cancelled) setLoading(false);
-      }
-    }
-
-    loadMissionData();
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  useEffect(() => {
-    let cancelled = false;
-    authProvider.getSession().then((user) => {
-      if (!cancelled && user) setAuthSession(user);
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, [setAuthSession]);
-
-  if (loading) return <LoadingPanel label={t("common.loading")} />;
-
-  if (error || !data) {
-    return (
-      <main className="flex min-h-screen items-center justify-center p-6">
-        <section className="panel panel-cut max-w-xl p-6">
-          <div className="tracked-label text-alert">{t("common.dataError")}</div>
-          <p className="body-copy mt-4">{error ?? t("common.noData")}</p>
-        </section>
-      </main>
-    );
-  }
-
+export default function App() {
   return (
-    <div dir={dir}>
-      <AppHeader />
-      {data.source === "mock" && <DemoBadge />}
-      <Nav />
-      <main
-        className={[
-          "min-h-screen px-4 pb-24 pt-24 lg:px-6 lg:pb-8",
-          dir === "rtl" ? "lg:mr-64" : "lg:ml-64"
-        ].join(" ")}
-      >
-        {currentView === "overview" && <Overview data={data} />}
-        {currentView === "live" && <LiveScan data={data} />}
-        {currentView === "geospatial" && <Geospatial data={data} />}
-        {currentView === "performance" && <ModelPerformance data={data} />}
-        {currentView === "provenance" && <Provenance data={data} />}
-        {currentView === "about" && <About data={data} />}
-      </main>
-    </div>
+    <Layout>
+      <Suspense fallback={<RouteFallback />}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/console" element={<Console />} />
+          <Route path="/scan" element={<Scan />} />
+          <Route path="/viewer" element={<Viewer />} />
+          <Route path="/layers" element={<Layers />} />
+          <Route path="/anomalies" element={<Anomalies />} />
+          <Route path="/reports" element={<Reports />} />
+          <Route path="/integrity" element={<Integrity />} />
+          <Route path="/export" element={<Export />} />
+          <Route path="/settings" element={<Settings />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </Suspense>
+    </Layout>
   );
 }

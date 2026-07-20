@@ -1,0 +1,21 @@
+route,element,classification,data_source,required_replacement
+/,neural background,DECORATIVE_VISUAL,procedural canvas,none
+/,intelligence core,DECORATIVE_VISUAL,procedural Three.js,none
+/,core load telemetry,FRONTEND_SIMULATION,timed frontend values,backend health endpoint
+/console,AOI catalogue,PLACEHOLDER_DATA,console/aois.ts,PostGIS AOI catalogue
+/console,sensor globe,DECORATIVE_VISUAL,procedural Three.js,none
+/scan,45-second demo sequence,FRONTEND_SIMULATION,DemoApiAdapter,live analysis events
+/scan,sensor throughput,FRONTEND_SIMULATION,procedural telemetry,GEE job telemetry
+/scan,neural status,FRONTEND_SIMULATION,procedural telemetry,inference service metrics
+/viewer,terrain surface,PLACEHOLDER_DATA,static demo textures,signed evidence layer
+/viewer,subsurface geometry,FRONTEND_SIMULATION,candidate visual mapping,real candidate geometry
+/layers,optical/SAR/thermal textures,PLACEHOLDER_DATA,public demo assets,object-storage layers
+/layers,fusion canvas,DECORATIVE_VISUAL,procedural canvas,none
+/anomalies,default candidate scores,PLACEHOLDER_DATA,anomalies/data.ts,result package candidates
+/anomalies,default coordinates,PLACEHOLDER_DATA,synthetic demo positions,result package coordinates
+/reports,default dossier,FRONTEND_SIMULATION,frontend template,server-generated signed report
+/integrity,seal animation,FRONTEND_SIMULATION,frontend animation,signature verification service
+/integrity,audit ledger,PLACEHOLDER_DATA,frontend demo ledger,backend audit events
+/export,bundle assembly,FRONTEND_SIMULATION,frontend timer,object-storage export job
+/settings,result package import,REAL_FUNCTIONAL,browser parser and validator,none
+/settings,live endpoint mode,BACKEND_REQUIRED,VITE_GT_API_BASE_URL,FastAPI deployment
