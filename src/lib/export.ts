@@ -2,11 +2,11 @@ export type ExportFormat = "csv" | "pdf";
 
 export function exportSnapshot(view: string, format: ExportFormat, payload: unknown): void {
   const timestamp = new Date().toISOString().replace(/[:.]/g, "-");
-  const filename = `heritage-sentinel_${view}_${timestamp}.${format}`;
+  const filename = `groundtruth-ai_${view}_${timestamp}.${format}`;
   const serialized =
     format === "csv"
       ? objectToCsv(payload)
-      : `Heritage Sentinel ${view} PDF snapshot stub\nGenerated: ${new Date().toISOString()}\n\n${JSON.stringify(
+      : `GroundTruth AI ${view} PDF snapshot stub\nGenerated: ${new Date().toISOString()}\n\n${JSON.stringify(
           payload,
           null,
           2

@@ -1,12 +1,12 @@
 {
-  "version": "HS-MOE-v31.8-harmonized",
+  "version": "GT-MOE-PUBLIC-v1.0",
   "trainedOn": "2026-07-04",
   "asOf": "2026-07-05T16:20:00Z",
   "logoMacroAUC": 0.842,
   "palestineHoldoutAUC": 0.691,
   "integrityBadge": "Spatial holdout - no coordinate leakage features",
   "thresholdNote": "Threshold selected without ground truth from the protected holdout region.",
-  "evalProtocolNotes": "Mock console values mirror the project audit format: spatial splits, leakage checks, and region-specific holdout reporting. Replace this file with signed evaluation output before production use.",
+  "evalProtocolNotes": "Synthetic console values demonstrate the project audit format: spatial splits, leakage checks, and region-specific holdout reporting. They are not production performance claims.",
   "regionAuc": [
     { "region": "Jordan", "auc": 0.812 },
     { "region": "Palestine Holdout", "auc": 0.691 },

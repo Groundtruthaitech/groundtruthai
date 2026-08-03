@@ -4,7 +4,6 @@ import { DemoBadge } from "./components/DemoBadge";
 import { LoadingPanel } from "./components/LoadingPanel";
 import { Nav } from "./components/Nav";
 import { useLanguage } from "./i18n/LanguageContext";
-import { authProvider } from "./lib/authProvider";
 import { mockDataProvider } from "./lib/mockDataProvider";
 import { About } from "./pages/About";
 import { Geospatial } from "./pages/Geospatial";
@@ -12,19 +11,12 @@ import { LiveScan } from "./pages/LiveScan";
 import { ModelPerformance } from "./pages/ModelPerformance";
 import { Overview } from "./pages/Overview";
 import { Provenance } from "./pages/Provenance";
-import { InvestorDemo } from "./pages/InvestorDemo";
 import { useMissionStore } from "./store/useMissionStore";
 import type { MissionData } from "./types";
 
 export default function App() {
-  const demoMode = new URLSearchParams(window.location.search).get("demo") === "1";
-  return demoMode ? <InvestorDemo /> : <LegacyApp />;
-}
-
-function LegacyApp() {
   const { dir, t } = useLanguage();
   const currentView = useMissionStore((state) => state.currentView);
-  const setAuthSession = useMissionStore((state) => state.setAuthSession);
   const [data, setData] = useState<MissionData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -49,16 +41,6 @@ function LegacyApp() {
       cancelled = true;
     };
   }, []);
-
-  useEffect(() => {
-    let cancelled = false;
-    authProvider.getSession().then((user) => {
-      if (!cancelled && user) setAuthSession(user);
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, [setAuthSession]);
 
   if (loading) return <LoadingPanel label={t("common.loading")} />;
 

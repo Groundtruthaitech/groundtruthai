@@ -25,8 +25,6 @@ export function AoiLocator({ patches, gridKm }: { patches: GeoPatch[]; gridKm: n
   const { t } = useLanguage();
   const setFocusedPatches = useMissionStore((state) => state.setFocusedPatches);
   const setTerrainProfile = useMissionStore((state) => state.setTerrainProfile);
-  const isAuthenticated = useMissionStore((state) => state.isAuthenticated);
-  const secureMode = useMissionStore((state) => state.secureMode);
   const [coordinate, setCoordinate] = useState("31.7767, 35.2345");
   const [size, setSize] = useState<AoiSize>("1km");
   const [error, setError] = useState<string | null>(null);
@@ -35,7 +33,7 @@ export function AoiLocator({ patches, gridKm }: { patches: GeoPatch[]; gridKm: n
   const [displayCoord, setDisplayCoord] = useState<{ lat: number; lon: number } | null>(null);
   const [emptyResult, setEmptyResult] = useState(false);
 
-  const revealPrecise = isAuthenticated && !secureMode;
+  const revealPrecise = false;
   const matchLabel = useMemo(() => matches.map((patch) => patch.id).join(", "), [matches]);
 
   async function handleSubmit(event: FormEvent) {

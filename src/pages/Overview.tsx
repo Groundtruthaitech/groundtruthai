@@ -19,7 +19,6 @@ export function Overview({ data }: { data: MissionData }) {
   const setShatteredExpert = useMissionStore((state) => state.setShatteredExpert);
   const selectedHexId = useMissionStore((state) => state.selectedHexId);
   const secureMode = useMissionStore((state) => state.secureMode);
-  const isAuthorized = useMissionStore((state) => state.isAuthorized);
 
   const hotspots = data.geoPatches.filter((patch) => patch.severity === "hotspot" || patch.severity === "critical");
   const selectedExpert = data.experts.find((expert) => expert.id === selectedExpertId) ?? data.experts[0];
@@ -28,7 +27,7 @@ export function Overview({ data }: { data: MissionData }) {
   const selectedPatchExpert = data.experts.find((expert) => expert.id === selectedPatch.expertId);
   const selectedDisplay = getDisplayCoordinate(selectedPatch, {
     secureMode,
-    isAuthorized,
+    isAuthorized: false,
     gridKm: data.secureGridKm
   });
 

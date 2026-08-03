@@ -1,9 +1,9 @@
 {
   "app": {
     "org": "GroundTruth AI",
-    "name": "Heritage Sentinel",
-    "version": "وحدة المهمة v4",
-    "demo": "وضع العرض"
+    "name": "منصة استخبارات القرار",
+    "version": "المنصة العامة v1.0",
+    "demo": "عرض ببيانات اصطناعية"
   },
   "nav": {
     "overview": "نظرة عامة",
@@ -13,26 +13,6 @@
     "provenance": "المصدر",
     "about": "حول"
   },
-  "auth": {
-    "login": "تسجيل الدخول",
-    "signup": "إنشاء حساب",
-    "logout": "خروج",
-    "email": "البريد الإلكتروني",
-    "password": "كلمة المرور",
-    "confirmPassword": "تأكيد كلمة المرور",
-    "submitLogin": "دخول الوحدة",
-    "submitSignup": "إنشاء حساب تجريبي",
-    "loginTitle": "دخول المشغل",
-    "signupTitle": "طلب وصول تجريبي",
-    "finePrint": "حساب تجريبي - غير متصل بعد بنظام هوية إنتاجي.",
-    "signedIn": "تم الدخول",
-    "validationEmail": "أدخل بريدا إلكترونيا صحيحا.",
-    "validationPassword": "يجب ألا تقل كلمة المرور عن 8 أحرف.",
-    "validationMatch": "كلمتا المرور غير متطابقتين.",
-    "invalidCredentials": "بيانات الدخول التجريبية غير صحيحة.",
-    "switchLogin": "لديك وصول؟ سجل الدخول",
-    "switchSignup": "تحتاج وصولا؟ أنشئ حسابا"
-  },
   "common": {
     "secure": "آمن",
     "authorized": "مصرح",
@@ -40,10 +20,10 @@
     "cancel": "إلغاء",
     "close": "إغلاق",
     "loadingLabel": "تحميل",
-    "loading": "تحميل بيانات المهمة التجريبية",
+    "loading": "تحميل بيانات المهمة الاصطناعية",
     "dataError": "خطأ في مزود البيانات",
     "noData": "لم تعد بيانات المهمة.",
-    "mock": "مصدر بيانات تجريبي",
+    "mock": "مصدر بيانات اصطناعي",
     "secureGridSnap": "تقريب إلى الشبكة الآمنة",
     "sensitiveMasked": "فئة حساسة مخفية",
     "preciseCoordinate": "إحداثيات دقيقة مصرح بها"

@@ -52,7 +52,7 @@ interface LanguageContextValue {
 }
 
 const dictionaries: Record<Language, Dictionary> = { en, ar };
-const STORAGE_KEY = "heritage-sentinel-language";
+const STORAGE_KEY = "groundtruth-ai-language";
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 

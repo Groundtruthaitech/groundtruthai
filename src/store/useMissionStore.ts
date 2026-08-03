@@ -1,5 +1,4 @@
 import { create } from "zustand";
-import type { AuthUser } from "../lib/authProvider";
 import type { ScanState, ViewId } from "../types";
 
 interface MissionStore {
@@ -9,9 +8,6 @@ interface MissionStore {
   selectedHexId: string | null;
   selectedExpertId: string | null;
   secureMode: boolean;
-  isAuthorized: boolean;
-  isAuthenticated: boolean;
-  user: AuthUser | null;
   focusedPatchIds: string[];
   focusSequence: number;
   terrainProfileHeights: number[];
@@ -26,8 +22,6 @@ interface MissionStore {
   selectHex: (id: string | null) => void;
   selectExpert: (id: string | null) => void;
   setSecureMode: (enabled: boolean) => void;
-  setAuthorized: (enabled: boolean) => void;
-  setAuthSession: (user: AuthUser | null) => void;
   setFocusedPatches: (ids: string[]) => void;
   clearFocusedPatches: () => void;
   setTerrainProfile: (heights: number[], label: string) => void;
@@ -41,9 +35,6 @@ export const useMissionStore = create<MissionStore>((set) => ({
   selectedHexId: null,
   selectedExpertId: null,
   secureMode: true,
-  isAuthorized: false,
-  isAuthenticated: false,
-  user: null,
   focusedPatchIds: [],
   focusSequence: 0,
   terrainProfileHeights: [],
@@ -58,14 +49,6 @@ export const useMissionStore = create<MissionStore>((set) => ({
   selectHex: (id) => set({ selectedHexId: id }),
   selectExpert: (id) => set({ selectedExpertId: id }),
   setSecureMode: (enabled) => set({ secureMode: enabled }),
-  setAuthorized: (enabled) => set({ isAuthorized: enabled }),
-  setAuthSession: (user) =>
-    set({
-      user,
-      isAuthenticated: Boolean(user),
-      isAuthorized: Boolean(user),
-      secureMode: true
-    }),
   setFocusedPatches: (ids) =>
     set((state) => ({
       focusedPatchIds: ids,

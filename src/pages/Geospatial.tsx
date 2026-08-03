@@ -5,17 +5,12 @@ import { SectionHeader } from "../components/SectionHeader";
 import { StatCard } from "../components/StatCard";
 import { WhatThisMeans } from "../components/WhatThisMeans";
 import { useLanguage } from "../i18n/LanguageContext";
-import { canRevealPreciseCoordinates } from "../lib/accessControl";
 import { useMissionStore } from "../store/useMissionStore";
 import type { MissionData } from "../types";
 
 export function Geospatial({ data }: { data: MissionData }) {
   const { t } = useLanguage();
   const secureMode = useMissionStore((state) => state.secureMode);
-  const isAuthorized = useMissionStore((state) => state.isAuthorized);
-  const isAuthenticated = useMissionStore((state) => state.isAuthenticated);
-  const setSecureMode = useMissionStore((state) => state.setSecureMode);
-  const canReveal = isAuthenticated && canRevealPreciseCoordinates(isAuthorized);
   const hotspots = data.geoPatches.filter((patch) => patch.severity === "hotspot" || patch.severity === "critical");
 
   return (
@@ -57,13 +52,13 @@ export function Geospatial({ data }: { data: MissionData }) {
               <input
                 type="checkbox"
                 checked={!secureMode}
-                disabled={!canReveal}
-                onChange={(event) => setSecureMode(!event.target.checked)}
+                disabled
+                readOnly
               />
               {t("geospatial.showPrecise")}
             </label>
             <span className="micro-caption text-thermal">
-              {canReveal ? t("geospatial.authorized") : t("geospatial.locked")}
+              {t("geospatial.locked")}
             </span>
           </div>
         </section>
@@ -78,7 +73,7 @@ export function Geospatial({ data }: { data: MissionData }) {
       <MapView
         patches={data.geoPatches}
         secureMode={secureMode}
-        isAuthorized={isAuthorized}
+        isAuthorized={false}
         gridKm={data.secureGridKm}
       />
 

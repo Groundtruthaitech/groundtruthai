@@ -1,6 +1,6 @@
 {
-  "name": "heritage-sentinel-mission-console-v2",
-  "version": "0.1.0",
+  "name": "groundtruth-ai-public-console",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {

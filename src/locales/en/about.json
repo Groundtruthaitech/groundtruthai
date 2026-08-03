@@ -2,8 +2,8 @@
   "about": {
     "eyebrow": "About",
     "mission": "Mission",
-    "missionBody1": "Heritage Sentinel is a geospatial ML research console for prioritizing archaeological survey candidates across the Levant using multispectral imagery, SAR, thermal signals and terrain derivatives. It does not claim discovery. It produces structured candidate evidence for expert review, secure handling and field validation.",
-    "missionBody2": "Collaboration inquiries, model audits, field-validation partnerships and manuscript review can be routed through the project team. Exact coordinate disclosure remains locked unless explicit authorization is supplied by a future auth provider.",
+    "missionBody1": "GroundTruth AI turns multisensor Earth-observation signals into ranked investigation priorities. This public console demonstrates the decision workflow across optical, SAR, thermal and terrain inputs using synthetic data only.",
+    "missionBody2": "Every candidate remains an investigation priority—not a confirmed discovery. Production models, source imagery, operational evidence, exact coordinates and protected methodologies remain private; field validation and expert review are always required.",
     "build": "Console build",
     "dataMode": "Data mode",
     "model": "Model",

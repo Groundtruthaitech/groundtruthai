@@ -38,7 +38,7 @@
     "empty": "No patches inside this AOI. Showing nearest secure grid cell.",
     "invalid": "Use decimal coordinates in the format lat, lon.",
     "range": "Latitude or longitude is outside the Levant mission envelope.",
-    "secureNote": "Showing nearest secure grid cell - sign in for precise coordinates.",
+    "secureNote": "Showing the nearest secure grid cell; precise coordinates are disabled in this public build.",
     "preciseNote": "Precise coordinate mode active for authenticated operator.",
     "crop": "Mock satellite crop"
   },
